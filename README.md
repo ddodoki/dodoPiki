@@ -1,5 +1,7 @@
 # dodoPiki
-> Desktop watermark tool with preview & batch processing  
+
+> Desktop watermark tool with preview & batch processing
+
 > ⚠️ This project was created for personal learning and experimental purposes.  
 > Stability, compatibility, and long-term maintenance are not guaranteed.  
 
@@ -72,7 +74,10 @@ Project: https://github.com/ddodoki/dodoPiki
 
 
 
+# dodoPiki (도도피키)
+
 > 이미지 워터마크 자동 처리 GUI (미리보기 + 일괄 처리)
+
 > ⚠️ 본 프로젝트는 개인 학습 및 실험 목적으로 제작되었습니다.  
 > 안정성, 호환성, 장기 유지보수는 보장되지 않습니다.
 
