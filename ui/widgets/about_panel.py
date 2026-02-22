@@ -113,7 +113,7 @@ class AboutPanel(QWidget):
         gl.addWidget(QLabel(self.app_version), 1, 2)
         
         # 홈페이지
-        gl.addWidget(QLabel("Homepage:"), 2, 1)
+        gl.addWidget(QLabel("Github:"), 2, 1)
         self.lbl_home = QLabel(self.homepage if self.homepage else "-")
         self.lbl_home.setTextInteractionFlags(
             Qt.TextInteractionFlag.TextSelectableByMouse
@@ -127,13 +127,14 @@ class AboutPanel(QWidget):
         
         # 라이선스 폴더 열기 버튼
         self.btn_license = QPushButton("Open License Folder")
-        self.btn_license.setMinimumWidth(140)
+        self.btn_license.setMinimumWidth(10)
         self.btn_license.clicked.connect(self._open_license_folder)
-        gl.addWidget(
-            self.btn_license, 3, 1, 1, 2,
-            alignment=Qt.AlignmentFlag.AlignRight
-        )
         
+        gl.addWidget(
+            self.btn_license, 3, 2, 1, 1,  # 3행 2열에 배치, 1개 열만 차지
+            alignment=Qt.AlignmentFlag.AlignLeft # 또는 AlignRight (취향에 따라 선택)
+        )
+
         # 빈 컬럼 (오른쪽 여백)
         gl.addWidget(QLabel(), 0, 3)
         
