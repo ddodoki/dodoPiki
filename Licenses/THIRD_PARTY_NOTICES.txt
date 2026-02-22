@@ -1,0 +1,63 @@
+========================================================================
+THIRD PARTY NOTICES
+========================================================================
+
+[ 한국어 ]
+
+이 소프트웨어는 다음과 같은 서드파티 라이브러리를 포함합니다.
+
+포함 라이브러리:
+• piexif
+• Pillow
+• PyInstaller
+• pyinstaller-hooks-contrib
+• Python runtime components
+• pywin32-ctypes
+• Qt / PySide6 runtime components
+
+각 라이브러리는 해당 라이선스를 따릅니다.
+라이선스 전문은 아래 경로에서 확인할 수 있습니다:
+
+Licenses/third_party/<library_name>/
+
+예:
+Licenses/third_party/Pillow/Pillow_LICENSE.txt
+
+PyInstaller 관련 안내:
+PyInstaller는 GPL 라이선스이지만,
+PyInstaller로 생성된 실행파일 자체가 자동으로 GPL 적용 대상이 되지는 않습니다.
+자세한 내용은 해당 라이선스 파일을 참조하십시오.
+
+서드파티 구성요소의 저작권은 각 저작권자에게 있습니다.
+
+
+------------------------------------------------------------------------
+
+[ English ]
+
+This software includes third-party components.
+
+Included libraries:
+• piexif
+• Pillow
+• PyInstaller
+• pyinstaller-hooks-contrib
+• Python runtime components
+• pywin32-ctypes
+• Qt / PySide6 runtime components
+
+Each library is distributed under its own license.
+License texts are located in:
+
+Licenses/third_party/<library_name>/
+
+Example:
+Licenses/third_party/Pillow/Pillow_LICENSE.txt
+
+PyInstaller notice:
+Although PyInstaller is GPL-licensed, executables generated using PyInstaller
+are not automatically subject to GPL terms. See its license for details.
+
+All rights to third-party components belong to their respective authors.
+
+========================================================================

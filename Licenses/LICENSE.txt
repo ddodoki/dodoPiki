@@ -1,0 +1,63 @@
+========================================================================
+LICENSE.txt
+========================================================================
+
+[ 한국어 안내문 ]
+
+저작권자:
+Copyright (c) 2026 ddodoki
+Project: https://github.com/ddodoki/dodoPiki
+
+본 소프트웨어는 MIT 라이선스에 따라 배포됩니다.
+
+허용 사항:
+- 자유로운 사용
+- 수정
+- 재배포
+- 상업적 사용
+
+조건:
+1. 소스 재배포 시 저작권 표시 및 본 라이선스를 포함해야 합니다.
+2. 바이너리 배포 시 (예: PyInstaller onedir 배포) 라이선스 고지를 포함해야 합니다.
+3. 재배포 시 반드시 "Licenses" 폴더 전체를 포함해야 합니다.
+
+면책:
+본 소프트웨어는 어떠한 보증 없이 제공됩니다.
+사용으로 인해 발생하는 모든 문제에 대한 책임은 사용자에게 있습니다.
+
+※ 법적 효력 기준은 아래 영문 원문입니다.
+
+
+========================================================================
+MIT License (Official English Version)
+========================================================================
+
+Copyright (c) 2026 ddodoki
+Project: https://github.com/ddodoki/dodoPiki
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+1. Redistributions of source code must retain the above copyright notice,
+   this list of conditions and the following disclaimer.
+
+2. Redistributions in binary form (including packaged builds such as
+   PyInstaller onedir distributions) must reproduce the above copyright
+   notice, this list of conditions and the following disclaimer in the
+   documentation and/or other materials provided with the distribution.
+
+3. Redistributions must include the entire "Licenses" directory.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+
+========================================================================

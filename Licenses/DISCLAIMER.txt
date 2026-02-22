@@ -1,0 +1,25 @@
+========================================================================
+DISCLAIMER.txt
+========================================================================
+
+[ 한국어 ]
+
+본 소프트웨어는 "있는 그대로" 제공됩니다.
+저작권자는 본 프로그램 사용으로 인해 발생하는 모든 손해, 데이터 손실,
+시스템 문제 등에 대해 책임을 지지 않습니다.
+
+중요한 파일은 반드시 백업 후 사용하십시오.
+
+
+------------------------------------------------------------------------
+
+[ English ]
+
+This software is provided "AS IS", without warranty of any kind.
+
+The author shall not be held liable for any damages, data loss, or system
+issues resulting from the use or misuse of this software.
+
+Always back up important data before processing files.
+
+========================================================================
